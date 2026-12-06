@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Generated audit records
+audit/*.json
+audit/audit_log.jsonl
+audit/*.graphml
+
+# Python testing
+.coverage
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
